@@ -21,6 +21,7 @@ void displayUserDetails(){
      System.out.println("User ID: "+userld);
      System.out.println("User Name: "+userName);
 }
+// Some changes
 void displayAccountDetails(){
      System.out.println("Account Number: "+accountNumber);
       System.out.println("Account Type: "+accountType);
